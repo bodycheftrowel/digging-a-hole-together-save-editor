@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bodycheftrowel.github.io/digging-a-hole-together-save-editor/sitemap.xml
